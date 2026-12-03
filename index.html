@@ -24,6 +24,11 @@
   .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   a.btn{display:inline-block;margin-top:10px;color:#2a5bff}
   footer{padding:32px 20px 60px;color:#6b7a99}
+  .trio{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:12px;align-items:end;margin-top:14px}
+  .trio figure{margin:0}
+  .trio img{width:100%;margin:0}
+  figcaption{font-size:.85rem;color:#6b7a99;text-align:center;margin-top:4px}
+  @media(max-width:640px){.trio{grid-template-columns:1fr}}
   
 </style>
 </head>
@@ -43,7 +48,7 @@
   <a href="#ad4"><b>Flyer IF Maker</b><span>Cliente real, A5</span></a>
   <a href="#f1"><b>Análise de 4 produtos</b><span>Os 4 princípios</span></a>
   <a href="#f2"><b>Desafio de edição</b><span>Remoção de fundo</span></a>
-  <a href="#f3"><b>Análise de cores</b><span>Apple, Natal</span></a>
+  <a href="#f3"><b>Análise de cores</b><span>Apple, campanha de Natal</span></a>
 </nav>
 
 <section id="ad1">
@@ -117,8 +122,12 @@
   <h3>A atividade</h3>
   <p>Escolher uma imagem, remover o fundo em um editor e mostrar o antes, o depois e o programa em uso.</p>
   <h3>Processo</h3>
-  <p>Recortei o objeto principal da foto e removi o fundo, conferindo as bordas com zoom no final.</p>
-  <p>O antes e o depois estão no meu post do fórum da disciplina.</p>
+  <p>Fotografei meu notebook e usei a ferramenta Remover Fundo do Pré-Visualização do macOS, que recorta automaticamente o objeto principal. A parte mais delicada foi a sombra, que precisei refazer algumas vezes até ficar boa.</p>
+  <div class="trio">
+    <figure><img src="img/f2-antes.jpg" alt="Foto original do notebook, com fundo" loading="lazy"><figcaption>Antes</figcaption></figure>
+    <figure><img src="img/f2-editor.jpg" alt="Menu Ações Rápidas com Remover Fundo no macOS" loading="lazy"><figcaption>Ferramenta em uso</figcaption></figure>
+    <figure><img src="img/f2-depois.jpg" alt="Notebook com o fundo removido" loading="lazy"><figcaption>Depois</figcaption></figure>
+  </div>
 </section>
 
 <section id="f3">
@@ -127,7 +136,8 @@
   <h3>A atividade</h3>
   <p>Identificar, com a roda de cores, o esquema de cores de um produto de design e o que ele comunica.</p>
   <h3>Análise</h3>
-  <p>As cores são análogas: vão do amarelo-claro ao verde-azulado, passando pelo verde-oliva e pelo verde, todas vizinhas na roda. Por isso a página não tem choque visual, mesmo com muitas imagens lado a lado. O verde também tem ligação com o Natal.</p>
+  <p>As cores são análogas: vão do amarelo-claro ao verde-azulado, passando pelo verde-oliva e pelo verde, todas vizinhas na roda. Por isso a página não tem choque visual, mesmo com muitas imagens lado a lado. O verde também tem ligação com o Natal. O único ponto fora do grupo é o azul do botão "Comprar presentes", usado de propósito para chamar o clique.</p>
+  <img src="img/f3-apple.jpg" alt="Página da Apple Brasil na campanha de Natal e roda de cores com as cores identificadas" loading="lazy">
 </section>
 </div>
 
